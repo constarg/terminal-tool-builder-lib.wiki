@@ -1,1 +1,1 @@
-Welcome to the terminal-tool-builder-lib wiki!
+Welcome to my library document, I hope you understand how this library works and find it useful for your projects. For any question you can either email me at argyrioukost@gmail.com or you can open an issue for me in the repository itself.
